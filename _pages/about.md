@@ -37,6 +37,7 @@ I am the maintainer of the [Reverse Traceroute](https://github.com/NEU-SNS/revtr
 
 ### Awards:
 
+- Junior Researcher Award, GDR RSD (CNRS national research network on Networks and Distributed Systems), 2026
 - Best paper award for our paper "Unpacking Internet Ossification: A Large-Scale Study of Path-Impairing Middleboxes Across IPv4 and IPv6" (PAM 2026)
 - Best paper award for our paper "The New (Pareto) Frontier of Cloud Routing: High Availability, Precise Control, or Configuration Stability-Choose Two" (ACM CoNEXT 2025)
 - Best paper award for our paper "GeoGiant: Vers une géolocalisation d'adresses IP à l'échelle grâce aux géants d'Internet" (CoRes 2024)

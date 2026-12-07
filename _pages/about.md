@@ -46,8 +46,8 @@ I am the maintainer of the [Reverse Traceroute](https://github.com/NEU-SNS/revtr
 - ISOC Pulse program mentor fellowship 2025 (10K$) 
 
 ### Projects:
-
-- HIJ-IX (409KE, CIEDS, starting Fall 2026): Attacks in the IXPs: Opportunities, impacts, and counter-measures with the nxthdr.dev platform.
+- GEN-T (Partner, 180K, ANR PRCE, starting January 2027): IA générative pour les jumeaux numériques des réseaux.
+- HIJ-IX (PI, 409KE, CIEDS, starting Fall 2026): Attacks in the IXPs: Opportunities, impacts, and counter-measures with the nxthdr.dev platform.
 - CIFRE doctoral project with AFNIC: How do AI agents reshape the Internet? 
 - EDMITT doctoral project: Augmenting Internet measurements with metadata for a better Internet cartography.
 
